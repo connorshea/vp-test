@@ -3,7 +3,9 @@
   "categories": {
     "correctness": "error"
   },
-  "rules": {},
+  "rules": {
+    "no-console": "error"
+  },
   "globals": {},
   "ignorePatterns": []
 }
